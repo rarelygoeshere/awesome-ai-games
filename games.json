@@ -100,6 +100,18 @@
       "summary": "Neon cyberpunk browser game by Raymel Francisco."
     },
     {
+      "id": "tordam",
+      "name": "TORDAM",
+      "url": "https://tordam.pages.dev/bu7cxgtbff4g/",
+      "genre": "action-shooters",
+      "ai_tools": ["AI-assisted"],
+      "engine": "Three.js",
+      "open_source": false,
+      "source_url": null,
+      "awards": [],
+      "summary": "3v3 wing-jet arena shooter where players use a magnetic hook and wing jets to hold Node 09 in an old town behind a dam."
+    },
+    {
       "id": "fly-pieter",
       "name": "Fly Pieter",
       "url": "https://fly.pieter.com",
@@ -182,6 +194,18 @@
       "source_url": "https://github.com/billpwchan/neon-zenith",
       "awards": [],
       "summary": "Fly a hover car through a rainy procedural cyberpunk Kowloon with time trials."
+    },
+    {
+      "id": "aegis",
+      "name": "AEGIS",
+      "url": "https://aegis.mnimiy.com/",
+      "genre": "racing-flight",
+      "ai_tools": ["AI-assisted"],
+      "engine": "Three.js",
+      "open_source": true,
+      "source_url": "https://github.com/Mnilax/aegis",
+      "awards": [],
+      "summary": "Browser flight sandbox where players fly powered armor through a destructible city, fight street gangs, race gates, and close a rift by destroying six relays."
     },
     {
       "id": "capybaras-delivering-food",
