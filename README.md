@@ -27,6 +27,7 @@ A simple list of **standalone games built with AI** that play right in your brow
 - **[Vibe Tanks](https://www.hammeranvilbrew.com/vibetanks)** — Battle in a 1v1 top-down tank duel inside one HTML file. Built with Claude.
 - **[Still Stars](https://playstillstars.com)** — Play a 3D action-adventure shooter in your browser. Built with Three.js.
 - **[Cyber Vibe 2025](https://cybervibe.raymelon.com)** — Explore and shoot in a neon cyberpunk browser game.
+- **[TORDAM](https://tordam.pages.dev/bu7cxgtbff4g/)** — Hold Node 09 in a 3v3 wing-jet shooter over a dam town. Built with Three.js.
 
 ---
 
@@ -39,6 +40,7 @@ A simple list of **standalone games built with AI** that play right in your brow
 - **[Hop.Earth](https://hop.earth)** — Drive any real road on Earth using OpenStreetMap data. Built with Three.js.
 - **[Swervle](https://swervle.com/)** — Race a new generated 3D track every day. Built with GPT, Claude, and Three.js.
 - **[Neon Zenith](https://github.com/billpwchan/neon-zenith)** — Fly a hover car through a rainy WebGPU neon city. Open source; built with Claude Code.
+- **[AEGIS](https://aegis.mnimiy.com/)** — Fly powered armor through a destructible city and close the rift. Built with Three.js. Open source.
 
 ---
 
