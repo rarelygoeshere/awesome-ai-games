@@ -1,0 +1,50 @@
+name: Submit a Game
+description: Suggest a playable AI-built or vibe-coded game.
+title: "[Add Game]: "
+labels: ["new-game"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Game Name
+      placeholder: e.g., Null Range
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Play URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: genre
+    attributes:
+      label: Genre
+      options:
+        - Action & Shooters
+        - Racing, Flight & Driving
+        - Adventure, Open Worlds & RPGs
+        - Strategy, Simulators & Classic Ports
+        - Puzzle, Trivia & Arcade
+    validations:
+      required: true
+  - type: input
+    id: tools
+    attributes:
+      label: AI Tools & Engine
+      placeholder: e.g., Claude Code, Three.js
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: GitHub Repo URL (if open source)
+      placeholder: https://github.com/...
+  - type: textarea
+    id: summary
+    attributes:
+      label: Short Description (1 sentence)
+      placeholder: Tell us what players do in the game.
+    validations:
+      required: true
