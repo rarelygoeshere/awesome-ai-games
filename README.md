@@ -5,6 +5,7 @@ A simple list of **standalone games built with AI** that play right in your brow
 - **Looking for platforms, studios, or MCP portals?** See [awesome-ai-game-platforms](https://github.com/rarelygoeshere/awesome-ai-game-platforms).
 - **Agents & scripts:** Read [`llms.txt`](llms.txt) or [`games.json`](games.json).
 - **Want to add a game?** Open an [issue](.github/ISSUE_TEMPLATE/submit-game.yml) or a pull request.
+- **Looking for platforms, studios, or MCP portals?** See [awesome-ai-game-platforms](https://github.com/rarelygoeshere/awesome-ai-game-platforms).
 
 ## Contents
 
