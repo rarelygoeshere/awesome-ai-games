@@ -1,0 +1,9 @@
+# Awesome AI Games
+
+A list of standalone browser games built with AI and vibe coding.
+
+## Files
+
+- [games.json](https://raw.githubusercontent.com/rarelygoeshere/awesome-ai-games/main/games.json): Structured JSON catalog of 39 verified AI-built games, engines, AI tools, and open-source links.
+- [README.md](https://raw.githubusercontent.com/rarelygoeshere/awesome-ai-games/main/README.md): Short human-readable list grouped by genre.
+- [Sibling Platforms Repo](https://github.com/rarelygoeshere/awesome-ai-game-platforms): Studios, MCP hosting portals, directories, jams, and communities.
